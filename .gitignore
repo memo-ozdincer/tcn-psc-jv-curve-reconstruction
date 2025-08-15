@@ -1,0 +1,62 @@
+# ---- Python basics
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg-info/
+.build/
+dist/
+.coverage*
+.pytest_cache/
+.cache/
+
+# ---- Virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Editors/OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ---- Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# ---- Logs & trainers
+logs/
+*.log
+lightning_logs/
+wandb/
+torch_compile_debug/
+
+# ---- Artifacts (models, plots, metrics) — keep folder with gitkeep
+artifacts/**
+!artifacts/.gitkeep
+
+# ---- Data (raw/big) — keep readme & samples
+data/**
+!data/README.md
+!data/samples/**
+samples/**
+
+# ---- Model files (don’t version weights by default)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.joblib
+*.bin
+*.npy
+*.npz
+*.parquet
+
+# ---- Gradio/temp outputs
+curve_*.csv
+
+# ---- Env / secrets
+.env
