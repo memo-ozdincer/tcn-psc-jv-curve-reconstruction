@@ -107,6 +107,6 @@ def main():
 
     Path(out_dir/"index.json").write_text(json.dumps({"samples": index}, indent=2))
     print(f"Wrote {len(index)} samples to {out_dir} (and index.json)")
-
+py
 if __name__ == "__main__":
     main()
